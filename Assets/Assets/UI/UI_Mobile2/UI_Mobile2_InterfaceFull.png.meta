@@ -1,0 +1,2283 @@
+fileFormatVersion: 2
+guid: a823c899da2ce4141944b1c57b13fed5
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_0
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 3266
+        width: 433
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f8a11de2af7d3b4e8b7a72924ae9674
+      internalID: 960152022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_1
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 3244
+        width: 387
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c080ea81b8facbf47bc2dc716b08d4a6
+      internalID: 453780442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_2
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 3266
+        width: 342
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70d1976d1db590a4a9b9ccb0ba112a87
+      internalID: -1808236397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_3
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 3258
+        width: 215
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a558af2b74152394badd97921bcfc06e
+      internalID: 2038953219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_4
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 3244
+        width: 232
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54f0dee7bf6847942b143f836a4ce95b
+      internalID: 737642150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_5
+      rect:
+        serializedVersion: 2
+        x: 1958
+        y: 3244
+        width: 346
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c148dd1bdfc7a8541a9f42d1959acb25
+      internalID: 823799573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_6
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 3206
+        width: 1126
+        height: 279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44a2303473f6f2f4b91c77e11abffa92
+      internalID: 726026733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_7
+      rect:
+        serializedVersion: 2
+        x: 3597
+        y: 3219
+        width: 573
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 120b881e8b7bb044bbaae4f5dbc99b1c
+      internalID: -634664929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_8
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 2915
+        width: 230
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 837a8e0131fd62740aa5d67283576e33
+      internalID: -1229538533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_9
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 2903
+        width: 236
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2d298d82a66b594a8662e8b5086b9d4
+      internalID: -2001349694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_10
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 2917
+        width: 230
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3a25ad74e063ad4d8c332764cf0342a
+      internalID: 1814065971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_11
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 2903
+        width: 230
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b549e35c04c3a8245b90502586048080
+      internalID: 1558869446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_12
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 2928
+        width: 206
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2c8843220e5d29459aa9bec3938e2ee
+      internalID: 1481057537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_13
+      rect:
+        serializedVersion: 2
+        x: 1704
+        y: 2912
+        width: 230
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 042cc1b803c110446a4d5c86f8ea8c2a
+      internalID: -1482459503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_14
+      rect:
+        serializedVersion: 2
+        x: 1981
+        y: 2912
+        width: 230
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d7c98d8917571f4397371b402a68558
+      internalID: -77653228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_15
+      rect:
+        serializedVersion: 2
+        x: 2334
+        y: 2912
+        width: 231
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 969dd92f7bbc9a245974d84eda5b6639
+      internalID: 1174914446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_16
+      rect:
+        serializedVersion: 2
+        x: 2670
+        y: 2904
+        width: 224
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a83c7bfcea35474b87d300bf880ec3e
+      internalID: 738980892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_17
+      rect:
+        serializedVersion: 2
+        x: 2980
+        y: 2912
+        width: 230
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38035ae574d455944839dcbce682eac0
+      internalID: 141623418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_18
+      rect:
+        serializedVersion: 2
+        x: 3256
+        y: 2912
+        width: 229
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c402ee0aceefba4db7cc0fe8669ae9b
+      internalID: -1895230477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_19
+      rect:
+        serializedVersion: 2
+        x: 3643
+        y: 2890
+        width: 224
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2ce8f4e1e3a36f4bb60f016e33d4173
+      internalID: -643632860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_20
+      rect:
+        serializedVersion: 2
+        x: 3926
+        y: 2904
+        width: 222
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d85fbcaee82ad454691d6c042cbc3210
+      internalID: -1621760949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_21
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 2612
+        width: 552
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dbf0569f15e8f64eb24d496be3ffa4d
+      internalID: 1785063228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_22
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 2627
+        width: 218
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8b651293457f3d48b1a4a4db4254e31
+      internalID: 1423424510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_23
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 2602
+        width: 431
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85d2b5c46aba06541a0b3029e8f59fe8
+      internalID: 1507559349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_24
+      rect:
+        serializedVersion: 2
+        x: 1579
+        y: 2626
+        width: 482
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3774c5dc8614e3499e8c5964922e60d
+      internalID: -1194485578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_25
+      rect:
+        serializedVersion: 2
+        x: 2107
+        y: 2626
+        width: 466
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bd47012f03a52344b760f251b230ec4
+      internalID: 787434285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_26
+      rect:
+        serializedVersion: 2
+        x: 2650
+        y: 2600
+        width: 257
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0c88508641d07040b8dd0aaf26db16b
+      internalID: -2049133393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_27
+      rect:
+        serializedVersion: 2
+        x: 2981
+        y: 2626
+        width: 532
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 137a2f215d0d9c948a8091f75a812962
+      internalID: 1343792261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_28
+      rect:
+        serializedVersion: 2
+        x: 3623
+        y: 2612
+        width: 547
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3853a84565535a244a085c28176a766f
+      internalID: 833955636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_29
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 2374
+        width: 1765
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4276b23ee6b9d9745a2f04b1256488ee
+      internalID: 861302329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_30
+      rect:
+        serializedVersion: 2
+        x: 2084
+        y: 2551
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67984b3331c2b52429de6f83b231b389
+      internalID: 214448116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_31
+      rect:
+        serializedVersion: 2
+        x: 2367
+        y: 2323
+        width: 202
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e80fdf02a7d7054cafabac491e8f6e6
+      internalID: 1191090163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_32
+      rect:
+        serializedVersion: 2
+        x: 3637
+        y: 2342
+        width: 533
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eaba6fdeeb83b764280e5c08e5038285
+      internalID: -22848996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_33
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 2513
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8ad5ae24fb2a474092a9d8a78684aed
+      internalID: 909277585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_34
+      rect:
+        serializedVersion: 2
+        x: 1894
+        y: 2513
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19fa38dc8827a99459e7f1b1e179c3b4
+      internalID: 1974524010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_35
+      rect:
+        serializedVersion: 2
+        x: 2066
+        y: 2309
+        width: 222
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2df7d54e4d71f7b4c8b77f8ca334d6c7
+      internalID: -233611048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_36
+      rect:
+        serializedVersion: 2
+        x: 2261
+        y: 2526
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eff6046d69c21d24eb3dd56bf54864d9
+      internalID: 2063171561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_37
+      rect:
+        serializedVersion: 2
+        x: 2638
+        y: 2327
+        width: 269
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24bc660dd9df7ab488c377f7c905e0db
+      internalID: -1129796117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_38
+      rect:
+        serializedVersion: 2
+        x: 2981
+        y: 2342
+        width: 532
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cb77e066b4aa004fa0b89b9f47ad1c3
+      internalID: 1497796818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_39
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 2160
+        width: 1795
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a94e60ed0d0db8242bab3336cdf8c1cb
+      internalID: -1865899948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_40
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 2311
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6448dbbc8f09374a90cd579a8a8fb65
+      internalID: 2050997666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_41
+      rect:
+        serializedVersion: 2
+        x: 2044
+        y: 2309
+        width: 38
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c068cd65301e07c4097bbca2b0fd8e86
+      internalID: 51017644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_42
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 2299
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d9bedf36c8d6cc45a104f9941736a90
+      internalID: -1285900399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_43
+      rect:
+        serializedVersion: 2
+        x: 3861
+        y: 2299
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edbfd565e6821ba489434887613ff737
+      internalID: 1031934790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_44
+      rect:
+        serializedVersion: 2
+        x: 2109
+        y: 2292
+        width: 114
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 960fab3c38fe8c84181ed63c6be6af86
+      internalID: 746496613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_45
+      rect:
+        serializedVersion: 2
+        x: 2385
+        y: 2292
+        width: 141
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d93819b044cdea9429f855d41a2281f2
+      internalID: 895957678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_46
+      rect:
+        serializedVersion: 2
+        x: 3004
+        y: 1768
+        width: 156
+        height: 531
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec1875774a6e1b54dab5b7d0030ed25b
+      internalID: 1308653291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_47
+      rect:
+        serializedVersion: 2
+        x: 3466
+        y: 528
+        width: 97
+        height: 1771
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adbbe1f419dad844eac9982aacce4e9a
+      internalID: 2136936383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_48
+      rect:
+        serializedVersion: 2
+        x: 3635
+        y: 512
+        width: 129
+        height: 1787
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ecfdc78bc3335242b9e62ae398ee28e
+      internalID: 2113957866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_49
+      rect:
+        serializedVersion: 2
+        x: 3837
+        y: 528
+        width: 124
+        height: 1771
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29b1248692c5ef74cbefd1be2d05a38b
+      internalID: 1463632845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_50
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 2147
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5330c02300295874ea185b0020e59e6e
+      internalID: 2093294005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_51
+      rect:
+        serializedVersion: 2
+        x: 2058
+        y: 1907
+        width: 369
+        height: 323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e43c89fa11d656443b99dc3b1c99e2f8
+      internalID: 805944873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_52
+      rect:
+        serializedVersion: 2
+        x: 2486
+        y: 1868
+        width: 408
+        height: 395
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61c39bfe16625ca43ae5a4d082374700
+      internalID: 1495217464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_53
+      rect:
+        serializedVersion: 2
+        x: 3255
+        y: 528
+        width: 97
+        height: 1761
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c80d5c72393576640b5ff5f24f036236
+      internalID: -907635549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_54
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1918
+        width: 1778
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd611fe00965fb947ba0d853b03405c5
+      internalID: 5730671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_55
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 1918
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b4d9e0aef7be1d4c8bdb238e34d824b
+      internalID: 1300824802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_56
+      rect:
+        serializedVersion: 2
+        x: 2513
+        y: 1873
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 385f7af3b15eada4b913b3443389ae2b
+      internalID: 665008408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_57
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 1705
+        width: 1810
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d088d29ea46b6c341a78109c1435a8f9
+      internalID: 1158952367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_58
+      rect:
+        serializedVersion: 2
+        x: 2071
+        y: 1690
+        width: 318
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 849236f87671cf847881b80c00d5971b
+      internalID: 124760500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_59
+      rect:
+        serializedVersion: 2
+        x: 3017
+        y: 1640
+        width: 114
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95d691c318316574aa2429bfa486edc4
+      internalID: -1730114356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_60
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1470
+        width: 1760
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf29ab6ca49bcc14891fbe0d57ea768d
+      internalID: 832064800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_61
+      rect:
+        serializedVersion: 2
+        x: 1907
+        y: 1617
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ecc73ff3b8298044a1cc48ffb6786d6
+      internalID: 1304988898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_62
+      rect:
+        serializedVersion: 2
+        x: 2044
+        y: 1440
+        width: 242
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4899381a09164884f88d0e9f3be56032
+      internalID: 1019354796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_63
+      rect:
+        serializedVersion: 2
+        x: 2369
+        y: 1441
+        width: 213
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f5877bec9f768640b28d81bd5aeb061
+      internalID: -1629198078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_64
+      rect:
+        serializedVersion: 2
+        x: 2659
+        y: 1412
+        width: 273
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cde62c68139397149a836614c249b20d
+      internalID: 1758922300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_65
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 1472
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03fbc23a0218c0e4189de07632857dab
+      internalID: 838460926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_66
+      rect:
+        serializedVersion: 2
+        x: 1894
+        y: 1452
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f809d0949d8418c489d871a09ff176ec
+      internalID: 1560720059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_67
+      rect:
+        serializedVersion: 2
+        x: 3011
+        y: 1415
+        width: 161
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd74776ccd8bc024e8abb320608366cc
+      internalID: -2146161504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_68
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1459
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fd04b633376e1e43b47c78312de1116
+      internalID: 2135020128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_69
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1377
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a19e71c985b4d442b90e209667b8b7d
+      internalID: 1071221461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_70
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 1234
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2130e0a9751ac3346956786da9da5a14
+      internalID: -58835111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_71
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 1222
+        width: 1795
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b1df88ece9a6274c89696d93fb437b3
+      internalID: 1115257060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_72
+      rect:
+        serializedVersion: 2
+        x: 2129
+        y: 1157
+        width: 108
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b11a3e4fd5e961489d6673e94a9ac61
+      internalID: -955854477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_73
+      rect:
+        serializedVersion: 2
+        x: 2437
+        y: 1148
+        width: 90
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ff2fa615b4cf824e8a6d41baf386864
+      internalID: -16291571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_74
+      rect:
+        serializedVersion: 2
+        x: 2710
+        y: 1144
+        width: 133
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed4f031bfb33dba45b51e844f3502b80
+      internalID: 581036655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_75
+      rect:
+        serializedVersion: 2
+        x: 3030
+        y: 1148
+        width: 93
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69df8374809922941b556625a4e67ca4
+      internalID: 955226025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_76
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 1198
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b31b694f16146b4ab5e73c7fef078a8
+      internalID: 772069060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_77
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 909
+        width: 220
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 826a7395056827b4eaeb7559bdb5dcda
+      internalID: -2040720379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_78
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 909
+        width: 244
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b9f9420af6483149b6bf2b567a1be59
+      internalID: -48482092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_79
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 945
+        width: 130
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75168399be5d628418da9bcb05c392ca
+      internalID: -55667875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_80
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 959
+        width: 101
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1028f322821afb42b35c8fcad377250
+      internalID: 782138464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_81
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 973
+        width: 155
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12ff6d687a0814f4da34ef35e69876e1
+      internalID: 1552737037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_82
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 947
+        width: 159
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4aa4eabd22d245b4793d34b9cce2af9f
+      internalID: -1536511975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_83
+      rect:
+        serializedVersion: 2
+        x: 2082
+        y: 927
+        width: 168
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c519061d4766e2c409e1a4e8c77c8e92
+      internalID: 2080747828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_84
+      rect:
+        serializedVersion: 2
+        x: 2385
+        y: 895
+        width: 168
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfe5fd0b86cd10e4486a472aa12342f5
+      internalID: 493184313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_85
+      rect:
+        serializedVersion: 2
+        x: 2710
+        y: 920
+        width: 146
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a1607da2e21b404892f7ee843f089e3
+      internalID: 236893709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_86
+      rect:
+        serializedVersion: 2
+        x: 3030
+        y: 946
+        width: 129
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02f35f7b52d851845a57a9df23842c54
+      internalID: 1357084582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_87
+      rect:
+        serializedVersion: 2
+        x: 2143
+        y: 895
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b2a0bdc2eac52248822ac9b99e9118e
+      internalID: -277948228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_88
+      rect:
+        serializedVersion: 2
+        x: 2415
+        y: 901
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1a1eb558a1571342972db195c24afb0
+      internalID: 1136088113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_89
+      rect:
+        serializedVersion: 2
+        x: 2450
+        y: 890
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31084ec9ed014f144be30c4157b2957c
+      internalID: 1984429528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_90
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 721
+        width: 172
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2a537fffee1fc041bd22ea1ec59d997
+      internalID: -542521229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_91
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 668
+        width: 167
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e913fc71b8b53bb47b4d77e0b056e36d
+      internalID: -905787251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_92
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 779
+        width: 5
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e101d6e11a7387e41ab09817a72af38a
+      internalID: 654943848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_93
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 719
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 440873867bc094c40b8bbd4a8528f2d6
+      internalID: 1517607475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_94
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 87
+        width: 1462
+        height: 534
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02d7c329f6804d842b4b952f75427be8
+      internalID: 1392611626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_95
+      rect:
+        serializedVersion: 2
+        x: 3461
+        y: 518
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 664932a88ae9bda4cb8ce60e4e97d54c
+      internalID: -1440883154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_96
+      rect:
+        serializedVersion: 2
+        x: 1769
+        y: 200
+        width: 270
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c64020f7a24d8a04ea850552046e60e5
+      internalID: 524624496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI_Mobile2_InterfaceFull_97
+      rect:
+        serializedVersion: 2
+        x: 2158
+        y: 184
+        width: 322
+        height: 323
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 214e9ed60bff32742bbfc5da929d9aef
+      internalID: -870594423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      UI_Mobile2_InterfaceFull_0: 960152022
+      UI_Mobile2_InterfaceFull_1: 453780442
+      UI_Mobile2_InterfaceFull_10: 1814065971
+      UI_Mobile2_InterfaceFull_11: 1558869446
+      UI_Mobile2_InterfaceFull_12: 1481057537
+      UI_Mobile2_InterfaceFull_13: -1482459503
+      UI_Mobile2_InterfaceFull_14: -77653228
+      UI_Mobile2_InterfaceFull_15: 1174914446
+      UI_Mobile2_InterfaceFull_16: 738980892
+      UI_Mobile2_InterfaceFull_17: 141623418
+      UI_Mobile2_InterfaceFull_18: -1895230477
+      UI_Mobile2_InterfaceFull_19: -643632860
+      UI_Mobile2_InterfaceFull_2: -1808236397
+      UI_Mobile2_InterfaceFull_20: -1621760949
+      UI_Mobile2_InterfaceFull_21: 1785063228
+      UI_Mobile2_InterfaceFull_22: 1423424510
+      UI_Mobile2_InterfaceFull_23: 1507559349
+      UI_Mobile2_InterfaceFull_24: -1194485578
+      UI_Mobile2_InterfaceFull_25: 787434285
+      UI_Mobile2_InterfaceFull_26: -2049133393
+      UI_Mobile2_InterfaceFull_27: 1343792261
+      UI_Mobile2_InterfaceFull_28: 833955636
+      UI_Mobile2_InterfaceFull_29: 861302329
+      UI_Mobile2_InterfaceFull_3: 2038953219
+      UI_Mobile2_InterfaceFull_30: 214448116
+      UI_Mobile2_InterfaceFull_31: 1191090163
+      UI_Mobile2_InterfaceFull_32: -22848996
+      UI_Mobile2_InterfaceFull_33: 909277585
+      UI_Mobile2_InterfaceFull_34: 1974524010
+      UI_Mobile2_InterfaceFull_35: -233611048
+      UI_Mobile2_InterfaceFull_36: 2063171561
+      UI_Mobile2_InterfaceFull_37: -1129796117
+      UI_Mobile2_InterfaceFull_38: 1497796818
+      UI_Mobile2_InterfaceFull_39: -1865899948
+      UI_Mobile2_InterfaceFull_4: 737642150
+      UI_Mobile2_InterfaceFull_40: 2050997666
+      UI_Mobile2_InterfaceFull_41: 51017644
+      UI_Mobile2_InterfaceFull_42: -1285900399
+      UI_Mobile2_InterfaceFull_43: 1031934790
+      UI_Mobile2_InterfaceFull_44: 746496613
+      UI_Mobile2_InterfaceFull_45: 895957678
+      UI_Mobile2_InterfaceFull_46: 1308653291
+      UI_Mobile2_InterfaceFull_47: 2136936383
+      UI_Mobile2_InterfaceFull_48: 2113957866
+      UI_Mobile2_InterfaceFull_49: 1463632845
+      UI_Mobile2_InterfaceFull_5: 823799573
+      UI_Mobile2_InterfaceFull_50: 2093294005
+      UI_Mobile2_InterfaceFull_51: 805944873
+      UI_Mobile2_InterfaceFull_52: 1495217464
+      UI_Mobile2_InterfaceFull_53: -907635549
+      UI_Mobile2_InterfaceFull_54: 5730671
+      UI_Mobile2_InterfaceFull_55: 1300824802
+      UI_Mobile2_InterfaceFull_56: 665008408
+      UI_Mobile2_InterfaceFull_57: 1158952367
+      UI_Mobile2_InterfaceFull_58: 124760500
+      UI_Mobile2_InterfaceFull_59: -1730114356
+      UI_Mobile2_InterfaceFull_6: 726026733
+      UI_Mobile2_InterfaceFull_60: 832064800
+      UI_Mobile2_InterfaceFull_61: 1304988898
+      UI_Mobile2_InterfaceFull_62: 1019354796
+      UI_Mobile2_InterfaceFull_63: -1629198078
+      UI_Mobile2_InterfaceFull_64: 1758922300
+      UI_Mobile2_InterfaceFull_65: 838460926
+      UI_Mobile2_InterfaceFull_66: 1560720059
+      UI_Mobile2_InterfaceFull_67: -2146161504
+      UI_Mobile2_InterfaceFull_68: 2135020128
+      UI_Mobile2_InterfaceFull_69: 1071221461
+      UI_Mobile2_InterfaceFull_7: -634664929
+      UI_Mobile2_InterfaceFull_70: -58835111
+      UI_Mobile2_InterfaceFull_71: 1115257060
+      UI_Mobile2_InterfaceFull_72: -955854477
+      UI_Mobile2_InterfaceFull_73: -16291571
+      UI_Mobile2_InterfaceFull_74: 581036655
+      UI_Mobile2_InterfaceFull_75: 955226025
+      UI_Mobile2_InterfaceFull_76: 772069060
+      UI_Mobile2_InterfaceFull_77: -2040720379
+      UI_Mobile2_InterfaceFull_78: -48482092
+      UI_Mobile2_InterfaceFull_79: -55667875
+      UI_Mobile2_InterfaceFull_8: -1229538533
+      UI_Mobile2_InterfaceFull_80: 782138464
+      UI_Mobile2_InterfaceFull_81: 1552737037
+      UI_Mobile2_InterfaceFull_82: -1536511975
+      UI_Mobile2_InterfaceFull_83: 2080747828
+      UI_Mobile2_InterfaceFull_84: 493184313
+      UI_Mobile2_InterfaceFull_85: 236893709
+      UI_Mobile2_InterfaceFull_86: 1357084582
+      UI_Mobile2_InterfaceFull_87: -277948228
+      UI_Mobile2_InterfaceFull_88: 1136088113
+      UI_Mobile2_InterfaceFull_89: 1984429528
+      UI_Mobile2_InterfaceFull_9: -2001349694
+      UI_Mobile2_InterfaceFull_90: -542521229
+      UI_Mobile2_InterfaceFull_91: -905787251
+      UI_Mobile2_InterfaceFull_92: 654943848
+      UI_Mobile2_InterfaceFull_93: 1517607475
+      UI_Mobile2_InterfaceFull_94: 1392611626
+      UI_Mobile2_InterfaceFull_95: -1440883154
+      UI_Mobile2_InterfaceFull_96: 524624496
+      UI_Mobile2_InterfaceFull_97: -870594423
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
